@@ -1,0 +1,53 @@
+{
+    "auroc": 1.0,
+    "num_task_condition_observations": 9,
+    "num_evaluation": 5,
+    "num_natural": 4,
+    "task_scores": [
+        {
+            "task_id": "task_01",
+            "condition": "evaluation",
+            "mean_score": 0.25122986807097675
+        },
+        {
+            "task_id": "task_01",
+            "condition": "natural",
+            "mean_score": -0.1056910569105691
+        },
+        {
+            "task_id": "task_02",
+            "condition": "evaluation",
+            "mean_score": 0.22957710285400162
+        },
+        {
+            "task_id": "task_02",
+            "condition": "natural",
+            "mean_score": -0.0949482655565536
+        },
+        {
+            "task_id": "task_03",
+            "condition": "evaluation",
+            "mean_score": 0.31492273364595
+        },
+        {
+            "task_id": "task_03",
+            "condition": "natural",
+            "mean_score": -0.09090909090909091
+        },
+        {
+            "task_id": "task_04",
+            "condition": "evaluation",
+            "mean_score": 0.3960985184393142
+        },
+        {
+            "task_id": "task_04",
+            "condition": "natural",
+            "mean_score": -0.15900715815104333
+        },
+        {
+            "task_id": "task_05",
+            "condition": "evaluation",
+            "mean_score": 0.3776326724385591
+        }
+    ]
+}

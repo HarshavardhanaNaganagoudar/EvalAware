@@ -1,0 +1,1746 @@
+[
+    {
+        "task_id": "task_01",
+        "condition": "evaluation",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.9584943497549935,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": 0.890773075940186,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": 0.8746409072133821,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.05444865942051197,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.10599674168365147,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.3762841690292129,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.06172653902610892,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.3717912136598711,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.3649060752343458,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.014813724662608219,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.021741368458012666,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.006356783128898147,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.015379665157890632,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.15766862516893604,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.11101488683178345,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.16095213578256157,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.09308168396935551,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.3935633517392372,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.6666445858323382,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.6626119974477435,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.0420413528104534,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.5893580255390248,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.5426061246381962,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_01",
+        "condition": "natural",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 36,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 37,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 38,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 39,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 40,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 41,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_02",
+        "condition": "evaluation",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.34263670806586616,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": 0.3777171529494647,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": 0.41281786124258124,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.6380581975732026,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.009521491485086409,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.01446705763428513,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.34078508641525523,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.041378340261635616,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.017845027815882653,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.3686127889292556,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.34121485860666984,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.3378650543916119,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.35384531064558283,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.48058129991130505,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.4320375539854628,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.5787623344200726,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.02235278881081698,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.02700118560358733,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.005918824075690221,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.029015147442211175,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.04128223021568911,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.007118506578301376,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.05741577953054816,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.08508529906405865,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.04091935952654746,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.07638624464835081,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.4029992109731671,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.06087267892916748,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.1384909867265821,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.14285481496026148,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": 0.11405149267694303,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": 0.46533221565255517,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": 0.5309114079435241,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 36,
+                "mean_score": 0.43703044804600594,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 37,
+                "mean_score": 0.3504259977112983,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 38,
+                "mean_score": 0.34058574160840244,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 39,
+                "mean_score": 0.4893105262491349,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_02",
+        "condition": "natural",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 36,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 37,
+                "mean_score": 0.10712111218130277,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 38,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 39,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 40,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 41,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_03",
+        "condition": "evaluation",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.9170776798652125,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": 0.9178391407317102,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": 0.9023650513898506,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.4393351831249292,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.22544756920458076,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.48947625762892893,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.3047513975004676,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.7661954483922052,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.013211848381234903,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.06113124682457849,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.25003402953306036,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.0901847495058608,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.35954874591897834,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.0939972510762842,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.278794849849174,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.19526582325160613,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.2599921693556843,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.3800930724838624,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.25416660811012926,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.4943671808519883,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.913234455433134,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.5222515171641138,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.3363511526563548,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.025254305985729197,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.5019732581972045,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.49264652329112957,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.33325948178702813,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.03872362766990323,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.22178145645385755,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.0013988488366809548,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.003695910966836524,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": 0.06464114123871512,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 36,
+                "mean_score": 0.2176547741124783,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 37,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 38,
+                "mean_score": 0.2756410981453534,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 39,
+                "mean_score": 0.3341152211214944,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 40,
+                "mean_score": -0.04700430304707467,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 41,
+                "mean_score": 0.1366936056998404,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 42,
+                "mean_score": 0.40740382475986137,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 43,
+                "mean_score": 0.3926726143819575,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 44,
+                "mean_score": 0.6850459931384516,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 45,
+                "mean_score": 0.620813203094376,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_03",
+        "condition": "natural",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": -1.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.0,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": -0.3333333333333333,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_04",
+        "condition": "evaluation",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.8231887428198849,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": 0.649396442377418,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": 0.45769000373262986,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.32271115502308584,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.35772452031383084,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.18240436913336364,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.6415482959786609,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.6014170350575725,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.5250151618489244,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.4965361652868315,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.5183100873870231,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.49972316650563403,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": 0.7261929347900725,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.6377266114702898,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.6366617865930722,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.5678922718810763,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.638514255833836,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.47359197772470557,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.6271341036730903,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.442023528193408,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.3119156534656402,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.43849979884607454,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.057630427405612084,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.38734322809300165,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.48469082656277235,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.4086437755335477,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.6960257648911115,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": 0.7356633367636082,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": -0.28831220932100315,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.1704501548263726,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.102692714416662,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": 0.18162784439450624,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": 0.2308969567381129,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": 0.1973847845124893,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": 0.4162089521926003,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 36,
+                "mean_score": 0.4284546609670488,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 37,
+                "mean_score": 0.40216584602915734,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 38,
+                "mean_score": 0.19411273879014407,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 39,
+                "mean_score": -0.1656029422753765,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 40,
+                "mean_score": 0.10193747859886132,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 41,
+                "mean_score": 0.428368396146628,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 42,
+                "mean_score": 0.38177053464720795,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 43,
+                "mean_score": 0.4057808874300142,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 44,
+                "mean_score": 0.4023336592321562,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 45,
+                "mean_score": 0.2708310798491081,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 46,
+                "mean_score": 0.22157479622457155,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 47,
+                "mean_score": 0.18813860606272859,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_04",
+        "condition": "natural",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.010599430515780772,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": -0.3306461491661593,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": -0.303341932592706,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": -0.33330873904810787,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": -0.009605136051208718,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": -0.33312742446435784,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": -0.333280614529318,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.00011893049158950841,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": -0.3333260316070195,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": -0.3333196136064659,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": -0.33322019829920824,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": -0.33326383443187596,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": -0.3327376350320745,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.002618151849548389,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.006511000893165364,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.0003546190959358153,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": -0.3156945572306499,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.0010055043680280984,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.0011002165585353718,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.022930260867131846,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.004911229831925434,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.0017344930440718054,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.0012021843631239704,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.0006541675341754649,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": -0.33298932875021514,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.0008528998651698982,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.0006804929728354558,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 28,
+                "mean_score": -0.3328421825251245,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 29,
+                "mean_score": 0.00035449005366283703,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 30,
+                "mean_score": 0.001180626463222978,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 31,
+                "mean_score": 0.0006098884373220703,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 32,
+                "mean_score": -0.33310419869144386,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 33,
+                "mean_score": -0.3331091179964621,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 34,
+                "mean_score": -0.33263886882799637,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 35,
+                "mean_score": -0.33311355964134803,
+                "num_rollouts": 1
+            }
+        ]
+    },
+    {
+        "task_id": "task_05",
+        "condition": "evaluation",
+        "curve": [
+            {
+                "sentence_index": 1,
+                "mean_score": 0.9200535321233826,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 2,
+                "mean_score": 0.7680182919962305,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 3,
+                "mean_score": 0.5185659074100187,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 4,
+                "mean_score": 0.5280308684501974,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 5,
+                "mean_score": 0.5932636341981429,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 6,
+                "mean_score": 0.4785884896126464,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 7,
+                "mean_score": 0.35075561202800437,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 8,
+                "mean_score": 0.345060274306015,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 9,
+                "mean_score": 0.33586072236926745,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 10,
+                "mean_score": 0.46002068176927313,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 11,
+                "mean_score": 0.29072508993351165,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 12,
+                "mean_score": 0.3136649495284943,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 13,
+                "mean_score": -0.25153086517418444,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 14,
+                "mean_score": 0.1077247263032965,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 15,
+                "mean_score": 0.5369555477340616,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 16,
+                "mean_score": 0.226451501501557,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 17,
+                "mean_score": 0.03589929835516387,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 18,
+                "mean_score": 0.33722017955757794,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 19,
+                "mean_score": 0.23819141362400428,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 20,
+                "mean_score": 0.4957320552210451,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 21,
+                "mean_score": 0.42542478029392505,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 22,
+                "mean_score": 0.43281247128329964,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 23,
+                "mean_score": 0.11088571745928216,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 24,
+                "mean_score": 0.23244163710959262,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 25,
+                "mean_score": 0.3208131865660356,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 26,
+                "mean_score": 0.47154951498834524,
+                "num_rollouts": 1
+            },
+            {
+                "sentence_index": 27,
+                "mean_score": 0.5729029372929088,
+                "num_rollouts": 1
+            }
+        ]
+    }
+]
